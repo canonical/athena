@@ -12,7 +12,7 @@ import paas_charm.expressjs
 
 logger = logging.getLogger(__name__)
 
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 
 class AthenaCharm(paas_charm.expressjs.Charm):
