@@ -15,7 +15,7 @@ services:
           - nginx
 
   dex:
-    image: dexidp/dex:v2.45.1
+    image: dexidp/dex:v2.46.1
     command:
       - /bin/sh
       - -ec
